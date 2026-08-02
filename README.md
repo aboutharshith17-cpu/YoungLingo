@@ -1,1 +1,1 @@
-# EduVault
+# YoungLingo
